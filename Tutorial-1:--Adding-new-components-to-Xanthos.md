@@ -2,10 +2,13 @@
 These tutorials demonstrate how to add a component to Xanthos using the accessible water module as an example.
 
 
-## STEP 1:  Ensure compatibility with what your model ingests/outputs with what Xanthos outputs/ingests
+## STEP 1:  Ensure compatibility
+
+Ensure compatibility with what your model ingests/outputs with what Xanthos outputs/ingests
 Functionality for converting to Xanthos IO spatiotemporal scale and units may have to be made in your module to ensure compatibility before integration.
 
 ## STEP 2:  Set up your configuration file
+
 Create a new, unique configuration tag for your module that will be represented in the configuration.ini file and read in `xanthos/data_reader/ini_reader.py`.  This section in the configuration.ini file will contain the variables and their associated values in a key: value pair similar to the following:
 
 ```ini
@@ -44,7 +47,9 @@ Create a variable and value under the `[Project]` tag that will be used to deter
 CalculateAccessibleWater    = 1
 ```
 
-## STEP 3:  Prepare `xanthos/data_reader/ini_reader.py`
+## STEP 3:  Prepare configuration reader
+
+The file `xanthos/data_reader/ini_reader.py` ingest the configuration.ini file and prepares your settings for use in Xanthos.
 
 Create a new module component check in `COMPONENT MODULE CHECK` section:
 
@@ -81,9 +86,13 @@ if a is not False:
             raise ValidationException("Accessible water range of GCAM years are outside the range of years in climate data.")
 ```
 
-## STEP 4:  Create a module for your code containing a `__init__.py` file and the other code to run your module.  The `__init__.py` file can be empty; its presence lets Python know that your directory is a Python module so that it may be called accordingly.
+## STEP 4:  Create a module
 
-## STEP 5:  Create a method in the `Components` class in the `xanthos\components.py` file that calls your module:
+Create a module for your code containing a `__init__.py` file and the other code to run your module.  The `__init__.py` file can be empty; its presence lets Python know that your directory is a Python module so that it may be called accordingly.
+
+## STEP 5:  Create a component
+
+Create a method in the `Components` class in the `xanthos\components.py` file that calls your module:
 
 ```python
 def accessible_water(self):
@@ -98,7 +107,9 @@ def accessible_water(self):
         AccessibleWater(self.s, self.data, self.Q)
 ```
 
-## STEP 5:  Add your method call to an existing or new configuration function in `xanthos\configurations.py` after the simulation calls:
+## STEP 5:  Add to a configuration
+
+Add your method call to an existing or new configuration function in `xanthos\configurations.py` after the simulation calls:
 
 ```python
 def pm_abcd_mrtm(config):
