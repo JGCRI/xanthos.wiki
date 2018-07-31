@@ -1,4 +1,3 @@
-# Available Modules
 This documentation details the parameters associated with each module available for use in Xanthos and how to represent them in the configuration file.
 
 ## Potential Evapotranspiration (PET)
