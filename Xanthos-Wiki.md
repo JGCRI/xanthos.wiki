@@ -1,6 +1,6 @@
 # Welcome!
 
-Our Wiki is meant to serve as a to communicate tutorials, features, and functionality of Xanthos 2.
+Our Wiki is meant to serve as a to communicate tutorials and the features of Xanthos v2 that are present and in development.
 
 # Contact Us
 
