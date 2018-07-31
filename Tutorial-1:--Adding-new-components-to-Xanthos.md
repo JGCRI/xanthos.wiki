@@ -1,6 +1,4 @@
-# Adding Xanthos components
 These tutorials demonstrate how to add a component to Xanthos using the accessible water module as an example.
-
 
 ## STEP 1:  Ensure compatibility
 
