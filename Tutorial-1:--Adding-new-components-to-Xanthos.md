@@ -105,7 +105,7 @@ def accessible_water(self):
         AccessibleWater(self.s, self.data, self.Q)
 ```
 
-## STEP 5:  Add to a configuration
+## STEP 6:  Add to a configuration
 
 Add your method call to an existing or new configuration function in `xanthos\configurations.py` after the simulation calls:
 
@@ -160,5 +160,5 @@ def pm_abcd_mrtm(config):
     return c
 ```
 
-## STEP 6: Run it!
+## STEP 7: Run it!
 
