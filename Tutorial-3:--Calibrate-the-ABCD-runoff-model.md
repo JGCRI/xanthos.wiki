@@ -14,6 +14,7 @@ Add the `[Calibrate]` section to your config file if it is not already present. 
 set_calibrate = <set to 0 for calibrating to observed runoff>
 observed = <full path with file name and extension to your observational data>
 obs_unit = <the unit of the input data; either km3_per_mth or mm_per_mth for runoff>
+calib_out_dir = <a local directory of your choosing>
 ```
 
 ### STEP 3:  Run it!
@@ -33,6 +34,7 @@ Add the `[Calibrate]` section to your config file if it is not already present. 
 set_calibrate = <set to 1 for calibrating to observed streamflow>
 observed = <full path with file name and extension to your observational data>
 obs_unit = <the unit of the input data; m3_per_sec for streamflow>
+calib_out_dir = <a local directory of your choosing>
 ```
 
 ### STEP 3:  Run it!
