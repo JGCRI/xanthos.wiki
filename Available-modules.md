@@ -99,7 +99,7 @@ Config tag:
 | Variable | Description | Required |
 | -------- | ----------- | -------- |
 | runoff_dir | The directory name of the runoff module chosen where its input files are stored | True |
-| PrecipitationFile | File name and extension to input mean monthly preciptation file in mm/month.  Array must be 2-D, where (gridcell_idx, month_idx).  File can be a NumPy array file (.npy) or a NetCDF Classic file (.nc). | True |
+| PrecipitationFile | File name and extension to input mean monthly precipitation file in mm/month.  Array must be 2-D, where (gridcell_idx, month_idx).  File can be a NumPy array file (.npy) or a NetCDF Classic file (.nc). | True |
 | PrecipVarName | If file is a NetCDF file, this is the variable name of precipitation. | False |
 
 
@@ -123,6 +123,10 @@ Config tag:
 | -------- | ----------- | -------- |
 | routing_dir | The directory name of the routing module chosen where its input files are stored | True |
 | routing_spinup | The number of months from the start of the data that will be used to spin-up the data as an integer. | True |
+| channel_velocity | File name with extension of the input channel velocity in m/s.  Array must be 2-D DRT data (280 x 720). File can be a NumPy array file (.npy). | True |
+| flow_distance | File name with extension of flow distance (m). | True |
+| flow_direction | File name with extension of flow direction. Array must be 2-D, containing bitwise values of flow codes. | True |
+
 
 # Optional Modules
 
