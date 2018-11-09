@@ -126,6 +126,7 @@ Config tag:
 | channel_velocity | File name with extension of the input channel velocity in m/s.  Array must be 2-D DRT data (280 x 720). File can be a NumPy array file (.npy). | True |
 | flow_distance | File name with extension of flow distance (m). | True |
 | flow_direction | File name with extension of flow direction. Array must be 2-D, containing bitwise values of flow codes. | True |
+| alt_runoff | File name with extension of runoff. Array must be 2-D (gridcell_idx, month_idx). | False |
 
 
 # Optional Modules
