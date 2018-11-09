@@ -8,11 +8,11 @@ Config tag:
 
 | Variable | Description | Required |
 | -------- | ----------- | -------- |
-| pet_module | The reference name of the PET model to be used.  Currently supported:  pm (for Panman-Monteith), hargreaves (for Hargreaves), and none (for cases where the user will provide their own PET input file). | True |
+| pet_module | The reference name of the PET model to be used.  Currently supported:  `pm` (for Penman-Monteith), `hargreaves` (for Hargreaves), and `none` (for cases where the user will provide their own PET input file). | True |
 | pet_file | Only used if `pet_module` is set to `none`.  This will be a full path file with extension to the input PET data in mm/month.  Array must be 2-D, where (gridcell_idx, month_idx).  File must be saved as a NumPy array file (.npy). | False |
 
 
-### Penman-Monetith
+### Penman-Monteith
 Config tag:
 ```ini
 [penman-monteith]
