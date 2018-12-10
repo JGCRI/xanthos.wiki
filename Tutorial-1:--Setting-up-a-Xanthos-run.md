@@ -36,7 +36,8 @@ Config tag:
 | n_basin | The number of basins in the input data; integer. | True |
 | StartYear | Start year of the run as an integer in YYYY format. | True |
 | EndYear | End year of the run as an integer in YYYY format. | True |
-| OutputFormat | The format to save the outputs in; 0 = NetCDF Classic, 1 = CSV. | True |
+| output_vars | Which variables to output, any of: 'pet' (potential evapotranspiration), 'aet' (actual evapotranspiration), 'q' (runoff), 'soilmoisture' (soil moisture), 'avgchflow' (average channel flow). | True |
+| OutputFormat | The format to save the outputs in; 0 = NetCDF Classic, 1 = CSV, 2 = Matlab, 3 = Parquet. | True |
 | OutputUnit | The unit to save the runoff outputs in; 0 = mm/time, 1 = km3/time, where time is either month or year. | True |
 | OutputInYear | 0 = output in month; 1 = aggregate into annual result. | True |
 | AggregateRunoffBasin | Create output file that has runoff aggregated by basin. 0 = False, 1 = True. | True |
