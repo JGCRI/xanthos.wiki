@@ -45,6 +45,7 @@ Config tag:
 | AggregateRunoffGCAMRegion | Create output file that has runoff aggregated by GCAM region. 0 = False, 1 = True. | True |
 | PerformDiagnostics | 1 = perform diagnostics, 0 = pass. | True |
 | CreateTimeSeriesPlot | 1 = create plots, 0 = pass. | True |
+| CalculateDroughtStats | Default is 0 for False, 1 for True | True |
 | CalculateAccessibleWater | 1 = calculate accessible water, 0 = pass. | True |
 | CalculateHydropowerPotential | 1 = calculate hydropower potential, 0 = pass. | True |
 | CalculateHydropowerActual | 1 = calculate hydropower actual, 0 = pass. | True |
