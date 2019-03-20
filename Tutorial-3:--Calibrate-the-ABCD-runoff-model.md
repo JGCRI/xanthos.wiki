@@ -15,6 +15,8 @@ set_calibrate = <set to 0 for calibrating to observed runoff>
 observed = <full path with file name and extension to your observational data>
 obs_unit = <the unit of the input data; either km3_per_mth or mm_per_mth for runoff>
 calib_out_dir = <a local directory of your choosing>
+calibration_basins = <optional, specific basin numbers to calibrate>
+
 ```
 
 ### STEP 3:  Run it!
