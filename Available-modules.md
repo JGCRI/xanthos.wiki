@@ -187,7 +187,7 @@ Config tag:
 | ResCapacityFile | File name with extension of the reservior storage capacity file as a CSV. | True |
 | BfiFile | File name with extension of the baseflow index (BFI) file as a CSV. | True |
 | HistEndYear | Four digit year YYYY for the historical end year. | True |
-| GCAM_StartYear | The start year YYYY of the Global Change Assessment Model (GCAM) to provide data for. | True |
+| GCAM_StartYear | The start year YYYY of the Global Change Analysis Model (GCAM) to provide data for. | True |
 | GCAM_EndYear | The end year YYYY of GCAM to provide data for. | True |
 | GCAM_YearStep | The time step in years as an integer to process | True |
 | MovingMeanWindow | The window size of the rolling mean as an integer. | True |
