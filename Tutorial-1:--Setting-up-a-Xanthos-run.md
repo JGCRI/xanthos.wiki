@@ -51,28 +51,31 @@ Config tag:
 | CalculateHydropowerActual | 1 = calculate hydropower actual, 0 = pass. | True |
 | Calibrate | 1 = run ABCD runoff calibration module, 0 = pass. | True |
 
-## Set up example.py
-Change path to configuration file to your location and run!
+# Get Started with Xanthos
+Set up Xanthos using the following steps:
+1.  Install Xanthos from GitHub using:
+    ```bash
+    python -m pip install git+https://github.com/JGCRI/xanthos.git
+    ```
+2.  Download the example data using the following in a Python prompt:
+    ```python
+    import xanthos
+    
+    # the directory that you want to download and extract the example data to
+    data_dir = "<my data download location>"
+    
+    # download and unzip the package data to your local machine
+    xanthos.get_package_data(data_dir)
+    ```
+3.  Setup your configuration file (.ini).  Examples are located in the "example" directory that you just downloaded.  Be sure to change the following variables to represent the local path to your example data:  `RootDir`, `TempMinFile`, `PrecipitationFile`.
+4.  To run Xanthos:
 
-```python
-from xanthos.model import Xanthos
-
-def run(ini):
-
-    # instantiate model
-    xth = Xanthos(ini)
-
-    # run intended configuration
-    xth.execute()
-
-    return xth
-
-
-if __name__ == "__main__":
-
-    # full path to parameterized config file
-    ini = '<the directory path to your example directory>/pm_abcd_mrtm.ini'
-
-    # run the model
-    xth = run(ini)
-```
+    ```python
+    import xanthos
+    
+    # the path and file name that my example configuration (.ini) file was downloaded to
+    config_file = '<path to my example config file>/pm_abcd_mrtm.ini'
+    
+    # run Xanthos 
+    xanthos.run_model(config_file)
+    ```
