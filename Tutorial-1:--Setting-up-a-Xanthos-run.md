@@ -51,7 +51,7 @@ Config tag:
 | CalculateHydropowerActual | 1 = calculate hydropower actual, 0 = pass. | True |
 | Calibrate | 1 = run ABCD runoff calibration module, 0 = pass. | True |
 
-# Get Started with Xanthos
+## Get Started with Xanthos
 Set up Xanthos using the following steps:
 1.  Install Xanthos from GitHub using:
     ```bash
